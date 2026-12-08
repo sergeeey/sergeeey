@@ -5,7 +5,7 @@
 **Researcher in AI evaluation and verification · background in fraud and security investigations**
 Almaty, Kazakhstan · Fellow, [Ronin Institute for Independent Scholarship 2.0](https://ronininstitute.org/scholars/) (independent affiliation)
 
-**Quick links:** [LinkedIn](https://www.linkedin.com/in/sergey-boyko-researcher/) · [GitHub](https://github.com/sergeeey) · [ORCID](https://orcid.org/0009-0009-2178-5701)
+**Quick links:** [LinkedIn](https://www.linkedin.com/in/sergey-boyko-researcher/) · [GitHub](https://github.com/sergeeey) · [ORCID](https://orcid.org/0009-0009-2178-5701) · [Zenodo works](https://zenodo.org/search?q=creators.orcid:%220009-0009-2178-5701%22)
 
 For 20+ years I investigated fraud and prepared evidence for legal decisions: police investigator, then security and anti-fraud lead in finance and fintech (Director of Internal and Economic Security at a financial holding, seven legal entities, until September 2026). I now apply the same discipline to AI-generated results and scientific claims: test them against independent evidence, controls and counterexamples, and state where the result stops holding.
 
