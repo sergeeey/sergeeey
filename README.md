@@ -5,7 +5,7 @@
 **Researcher in AI evaluation and verification · background in fraud and security investigations**
 Almaty, Kazakhstan · Fellow, [Ronin Institute for Independent Scholarship 2.0](https://ronininstitute.org/scholars/) (independent affiliation)
 
-**Quick links:** [LinkedIn](https://www.linkedin.com/in/sergey-boyko-researcher/) · [GitHub](https://github.com/sergeeey) · [ORCID](https://orcid.org/0009-0009-2178-5701) · [AIAS+ 2026](https://www.aiasplus.org/)
+**Quick links:** [LinkedIn](https://www.linkedin.com/in/sergey-boyko-researcher/) · [GitHub](https://github.com/sergeeey) · [ORCID](https://orcid.org/0009-0009-2178-5701) · [Zenodo works](https://zenodo.org/search?q=creators.orcid:%220009-0009-2178-5701%22) · [AIAS+ 2026](https://www.aiasplus.org/)
 
 *AIAS+ is the official conference site; my poster is accepted, while publication in the proceedings remains under review.*
 
